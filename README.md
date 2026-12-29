@@ -23,5 +23,6 @@
 ![Report View](screenshots/report-desktop.png)
 
 ## Links
-- **Project Repo:** https://github.com/Mohammad-7600/Week6_Meridian_Desk
+- **Project Repo:** https://github.com/Mohammad-7600/internnova-cybersecurity-internship-final-project
 - **Internship Portfolio:** https://github.com/Mohammad-7600/internnova-cybersecurity-internship
+
